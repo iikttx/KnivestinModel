@@ -1,0 +1,10 @@
+module Base
+{
+    timedAction OpenTinCanWithKnife
+    {
+        metabolics = LightDomestic,
+        actionAnim = OpenTinCanWithKnife,
+        sound = OpenCannedFoodWithKnife,
+        prop1 = Base.Knife,
+    }
+}

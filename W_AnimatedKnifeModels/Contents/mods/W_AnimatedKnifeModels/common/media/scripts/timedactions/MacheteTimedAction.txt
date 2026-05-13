@@ -1,0 +1,10 @@
+module Base
+{
+    timedAction OpenTinCanWithMachete
+    {
+        metabolics = LightDomestic,
+        actionAnim = OpenTinCanWithMachete,
+        sound = OpenCannedFoodWithKnife,
+        prop1 = Base.Machete,
+    }
+}

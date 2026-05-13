@@ -1,0 +1,5 @@
+name=Wesch's Animated Knife Models
+poster=poster.png
+id=w_animatedknifemodels
+description=Instead of using the default Kitchen Knife model when opening cans with a knife, all knives will now use their respective static models during the animation.
+url=

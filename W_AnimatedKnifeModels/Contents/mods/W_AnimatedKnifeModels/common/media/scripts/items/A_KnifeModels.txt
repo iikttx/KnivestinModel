@@ -1,0 +1,137 @@
+module Base
+{
+
+	item CrudeKnife
+	{
+		StaticModel = CrudeKnife,
+		WorldStaticModel = CrudeKnife,
+	}
+
+	item FightingKnife
+	{
+		StaticModel = FightingKnife,
+		WorldStaticModel = FightingKnife,
+	}
+
+	item FlintKnife
+	{
+		StaticModel = FlintKnife,
+		WorldStaticModel = FlintKnife,
+	}
+
+	item HandguardDagger
+	{
+		StaticModel = HandguardDagger,
+		WorldStaticModel = HandguardDagger,
+	}
+
+	item HuntingKnife
+	{
+		StaticModel = HuntingKnife,
+		WorldStaticModel = HuntingKnife,
+	}
+
+	item HuntingKnifeForged
+	{
+		StaticModel = HuntingKnifeForged,
+		WorldStaticModel = HuntingKnifeForged,
+	}
+
+	item KitchenKnifeForged
+	{
+		StaticModel = KitchenKnifeForged,
+		WorldStaticModel = KitchenKnifeForged,
+	}
+
+	item KnifeButterfly
+	{
+		StaticModel = KnifeButterfly,
+		WorldStaticModel = KnifeButterfly,
+	}
+
+	item KnifeFillet
+	{
+		StaticModel = KnifeFillet,
+		WorldStaticModel = KnifeFillet,
+	}
+
+	item KnifeParing
+	{
+		StaticModel = KnifeParing,
+		WorldStaticModel = KnifeParing,
+	}
+
+	item KnifePocket
+	{
+		StaticModel = KnifePocket,
+		WorldStaticModel = KnifePocket,
+	}
+
+	item KnifeSushi
+	{
+		StaticModel = KnifeSushi,
+		WorldStaticModel = KnifeSushi,
+	}
+
+	item LargeKnife
+	{
+		StaticModel = LargeKnife,
+		WorldStaticModel = LargeKnife,
+	}
+
+	item LargeKnife_Scrap
+	{
+		StaticModel = LargeKnife_Scrap,
+		WorldStaticModel = LargeKnife_Scrap,
+	}
+
+	item LongCrudeKnife
+	{
+		StaticModel = LongCrudeKnife,
+		WorldStaticModel = LongCrudeKnife,
+	}
+
+
+	item RailroadSpikeKnife
+	{
+		StaticModel = RailroadSpikeKnife,
+		WorldStaticModel = RailroadSpikeKnife,
+	}
+
+	item SharpedStone
+	{
+		StaticModel = SharpedStone,
+		WorldStaticModel = SharpedStone,
+	}
+
+	item SmallKnife
+	{
+		StaticModel = SmallKnife,
+		WorldStaticModel = SmallKnife,
+	}
+
+	item SteakKnife
+	{
+		StaticModel = SteakKnife,
+		WorldStaticModel = SteakKnife,
+	}
+
+	item StoneKnifeLong
+	{
+		StaticModel = StoneKnifeLong,
+		WorldStaticModel = StoneKnifeLong,
+	}
+
+	item StraightRazor
+	{
+		StaticModel = StraightRazor,
+		WorldStaticModel = StraightRazor,
+	}
+
+	item SwitchKnife
+	{
+		StaticModel = SwitchKnife,
+		WorldStaticModel = SwitchKnife,
+	}
+
+}

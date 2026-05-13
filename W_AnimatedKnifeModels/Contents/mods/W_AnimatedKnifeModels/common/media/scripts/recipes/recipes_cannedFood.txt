@@ -1,0 +1,95 @@
+module Base
+{
+
+    craftRecipe OpenWaterRationCanWithMachete
+    {
+        time = 80,
+        timedAction = OpenTinCanWithMachete,
+        OnCreate = RecipeCodeOnCreate.openWaterCanKnife,
+        Tooltip = Tooltip_Recipe_OpenCanWithKnife,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        inputs
+        {
+            item 1 tags[W_Machete] mode:keep flags[MayDegrade;IsNotDull],
+            item 1 [Base.WaterRationCan] flags[Prop2;DontPutBack],
+        }
+        outputs
+        {
+        }
+    }
+
+    craftRecipe OpenUnlabeledCanWithMachete
+    {
+        time = 80,
+        timedAction = OpenTinCanWithMachete,
+        OnCreate = RecipeCodeOnCreate.openMysteryCan,
+        Tooltip = Tooltip_Recipe_OpenCanWithKnife,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        inputs
+        {
+            item 1 tags[W_Machete] mode:keep flags[MayDegrade;IsNotDull],
+            item 1 [Base.MysteryCan] flags[Prop2;DontPutBack],
+        }
+        outputs
+        {
+        }
+    }
+
+    craftRecipe OpenDentedUnlabeledCanWithMachete
+    {
+        time = 80,
+        timedAction = OpenTinCanWithMachete,
+        OnCreate = RecipeCodeOnCreate.openDentedCanKnife,
+        Tooltip = Tooltip_Recipe_OpenCanWithKnife,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        inputs
+        {
+            item 1 tags[W_Machete] mode:keep flags[MayDegrade;IsNotDull],
+            item 1 [Base.DentedCan] flags[Prop2;DontPutBack],
+        }
+        outputs
+        {
+        }
+    }
+
+    craftRecipe OpenCannedFoodWithMachete
+    {
+        time = 80,
+        timedAction = OpenTinCanWithMachete,
+        OnCreate = RecipeCodeOnCreate.openCan,
+        Tooltip = Tooltip_Recipe_OpenCanWithKnife,
+        Tags = AnySurfaceCraft;Cooking,
+        category = Cooking,
+        inputs
+        {
+            item 1 tags[W_Machete] mode:keep flags[MayDegrade;IsNotDull],
+            item 1 [Base.TinnedBeans;Base.CannedBolognese;Base.CannedCarrots2;Base.CannedChili;Base.CannedCorn;Base.CannedMilk;Base.CannedFruitBeverage;Base.CannedFruitCocktail;Base.CannedMushroomSoup;Base.CannedPeaches;Base.CannedPeas;Base.CannedPineapple;Base.CannedPotato2;Base.TinnedSoup;Base.CannedTomato2;Base.Dogfood] mappers[foodType] flags[Prop2;DontPutBack],
+        }
+        outputs
+        {
+            item 1 mapper:foodType,
+        }
+        itemMapper foodType
+        {
+            Base.OpenBeans = Base.TinnedBeans,
+            Base.CannedBologneseOpen = Base.CannedBolognese,
+            Base.CannedCarrotsOpen = Base.CannedCarrots2,
+            Base.CannedChiliOpen = Base.CannedChili,
+            Base.CannedCornOpen = Base.CannedCorn,
+            Base.CannedMilkOpen = Base.CannedMilk,
+            Base.CannedFruitBeverageOpen = Base.CannedFruitBeverage,
+            Base.CannedFruitCocktailOpen = Base.CannedFruitCocktail,
+            Base.CannedMushroomSoupOpen = Base.CannedMushroomSoup,
+            Base.CannedPeachesOpen = Base.CannedPeaches,
+            Base.CannedPeasOpen = Base.CannedPeas,
+            Base.CannedPineappleOpen = Base.CannedPineapple,
+            Base.CannedPotatoOpen = Base.CannedPotato2,
+            Base.TinnedSoupOpen = Base.TinnedSoup,
+            Base.CannedTomatoOpen = Base.CannedTomato2,
+            Base.DogfoodOpen = Base.Dogfood,
+        }
+    }
+}
